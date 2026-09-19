@@ -1,7 +1,7 @@
-## Interface: 120105, 110207, 50504, 40402, 38002, 30405, 20506, 16001, 11509
+## Interface: 120100, 110207, 50504, 40402, 38002, 30405, 20506, 16001, 11509
 ## Title: LagBar
 ## Author: Xruptor
-## Version: 8.6
+## Version: 8.7
 ## IconTexture: 136091
 ## X-Curse-Project-ID: 17487
 ## X-WoWI-ID: 12373
